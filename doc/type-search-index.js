@@ -1,0 +1,1 @@
+typeSearchIndex = [{"l":"All Classes and Interfaces","u":"allclasses-index.html"},{"p":"usables","l":"Cliente"},{"p":"hilos","l":"HiloEnvio"},{"p":"hilos","l":"HiloRecepcion"},{"p":"usables","l":"Servidor"}];updateSearchResults();
